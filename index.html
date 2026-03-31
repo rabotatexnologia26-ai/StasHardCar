@@ -3,10 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stas Profile</title>
+    <title>Stas Hard Car</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(90deg, #f3ec78, #af4261);
+            overflow-x: hidden;
+        }
+        .hero {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            animation: fadeIn 1s ease;
+        }
+        .chess, .origami {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 50px;
+            animation: slideIn 0.5s ease;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes slideIn {
+            from { transform: translateY(100px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
 </head>
 <body>
-    <h1>Welcome to Stas Profile</h1>
-    <p>This is a brief introduction to Stas and his work.</p>
+    <div class="hero">
+        <h1>Welcome to Stas Hard Car</h1>
+        <h2>Stas - A Passionate Chess Player</h2>
+    </div>
+    <div class="chess">
+        <img src="path_to_chess_image.jpg" alt="Chess">
+        <p>Chess is not just a game for me. It's a way of life!</p>
+    </div>
+    <div class="origami">
+        <img src="path_to_origami_image.jpg" alt="Origami">
+        <p>Origami is an art that brings paper to life!</p>
+    </div>
 </body>
 </html>
